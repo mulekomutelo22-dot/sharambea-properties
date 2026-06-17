@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0;}
+    html{scroll-behavior:smooth;}
+    body{background:#111111;color:#fff;font-family:'Manrope',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+    ::selection{background:#D4AF37;color:#000;}
+    svg{display:block;}
+    input,textarea,select,button{font-family:inherit;}
+    input::placeholder,textarea::placeholder{color:rgba(255,255,255,0.4);}
+    select option{background:#111111;color:#fff;}
+    a{text-decoration:none;color:inherit;}
+    @keyframes popIn{from{opacity:0;transform:translateY(16px) scale(.96);}to{opacity:1;transform:none;}}
+  </style>
+</helmet>
+
+<div data-screen-label="Landing" style="background:#111111;min-height:100vh;position:relative;">
+
+  <!-- NAV -->
+  <nav id="site-nav" style="position:fixed;top:0;left:0;width:100%;z-index:50;padding:24px 0;background:transparent;border-bottom:1px solid transparent;transition:background .3s ease,padding .3s ease,box-shadow .3s ease,border-color .3s ease;">
+    <div style="max-width:1200px;margin:0 auto;padding:0 24px;display:flex;justify-content:space-between;align-items:center;">
+      <div style="font-size:22px;font-weight:800;letter-spacing:1px;display:flex;align-items:center;gap:10px;">
+        <i data-lucide="home" style="width:26px;height:26px;color:#D4AF37;"></i>
+        <span>SHARAMBEA<span style="color:#D4AF37;font-weight:300;margin-left:2px;">PROPERTIES</span></span>
+      </div>
+      <div style="display:flex;gap:34px;font-size:12px;text-transform:uppercase;letter-spacing:2px;color:#cfcfcf;align-items:center;">
+        <a href="#services" style="transition:color .2s;" style-hover="color:#D4AF37;">Services</a>
+        <a href="#properties" style="transition:color .2s;" style-hover="color:#D4AF37;">Properties</a>
+        <a href="#contact" style="transition:color .2s;" style-hover="color:#D4AF37;">Contact</a>
+      </div>
+      <a href="#contact" style="display:flex;align-items:center;gap:8px;border:1px solid #D4AF37;background:rgba(212,175,55,0.1);color:#D4AF37;padding:10px 22px;border-radius:999px;font-size:13px;font-weight:600;transition:all .25s;" style-hover="background:#D4AF37;color:#000;">
+        <i data-lucide="calendar" style="width:16px;height:16px;"></i> Book a Viewing
+      </a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section style="position:relative;min-height:100vh;display:flex;align-items:center;padding:120px 0 60px;overflow:hidden;">
+    <div style="position:absolute;inset:0;z-index:0;">
+      <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(17,17,17,0.92) 0%,rgba(17,17,17,0.75) 55%,rgba(17,17,17,0.55) 100%);z-index:10;"></div>
+      <img src="https://images.unsplash.com/photo-1600607687931-570a27ac5555?auto=format&fit=crop&w=2000&q=80" alt="Luxury Real Estate" style="width:100%;height:100%;object-fit:cover;" />
+    </div>
+    <div style="max-width:1200px;margin:0 auto;padding:0 24px;position:relative;z-index:10;display:flex;flex-wrap:wrap;align-items:center;gap:48px;width:100%;">
+      <div data-reveal style="flex:1 1 520px;opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease;">
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:26px;">
+          <div style="display:flex;gap:2px;color:#D4AF37;">
+            <i data-lucide="star" style="width:16px;height:16px;fill:#D4AF37;color:#D4AF37;"></i>
+            <i data-lucide="star" style="width:16px;height:16px;fill:#D4AF37;color:#D4AF37;"></i>
+            <i data-lucide="star" style="width:16px;height:16px;fill:#D4AF37;color:#D4AF37;"></i>
+            <i data-lucide="star" style="width:16px;height:16px;fill:#D4AF37;color:#D4AF37;"></i>
+            <i data-lucide="star" style="width:16px;height:16px;fill:#D4AF37;color:#D4AF37;"></i>
+          </div>
+          <span style="font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#cfcfcf;">5.0 Google Rating</span>
+        </div>
+        <h1 style="font-family:'Cormorant Garamond',serif;font-size:clamp(44px,6.4vw,78px);font-weight:600;line-height:1.02;margin-bottom:24px;letter-spacing:-0.5px;">
+          Your Trusted<br>
+          <span style="background:linear-gradient(135deg,#D4AF37 0%,#AA8C2C 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;">Property Partner</span><br>
+          in Namibia
+        </h1>
+        <p style="font-size:19px;line-height:1.6;color:#a8a8a8;margin-bottom:38px;max-width:540px;font-weight:300;">
+          Helping clients buy, sell and rent properties with confidence. Benefit from expert local knowledge and personalized service.
+        </p>
+        <div style="display:flex;flex-wrap:wrap;gap:16px;margin-bottom:44px;">
+          <a href="#contact" style="background:#D4AF37;color:#000;padding:16px 30px;border-radius:3px;font-weight:600;letter-spacing:.3px;display:flex;align-items:center;justify-content:center;gap:10px;transition:background .25s;" style-hover="background:#fff;">
+            Get a Free Property Consultation <i data-lucide="arrow-right" style="width:18px;height:18px;"></i>
+          </a>
+          <a href="{{ telLink }}" style="border:1px solid rgba(212,175,55,0.5);color:#fff;padding:16px 30px;border-radius:3px;font-weight:600;letter-spacing:.3px;display:flex;align-items:center;justify-content:center;gap:10px;transition:background .25s;" style-hover="background:rgba(212,175,55,0.1);">
+            <i data-lucide="phone" style="width:18px;height:18px;"></i> Speak to Chelsea Today
+          </a>
+        </div>
+        <div style="display:flex;gap:32px;font-size:14px;color:#a8a8a8;flex-wrap:wrap;">
+          <div style="display:flex;align-items:center;gap:8px;"><i data-lucide="clock" style="width:18px;height:18px;color:#D4AF37;"></i> Fast Response</div>
+          <div style="display:flex;align-items:center;gap:8px;"><i data-lucide="shield-check" style="width:18px;height:18px;color:#D4AF37;"></i> Professional Guidance</div>
+        </div>
+      </div>
+
+      <!-- Agent spotlight -->
+      <div data-reveal style="flex:0 1 340px;position:relative;opacity:0;transform:translateY(30px);transition:opacity .7s ease .15s,transform .7s ease .15s;">
+        <div style="position:absolute;inset:0;background:linear-gradient(135deg,#D4AF37,#AA8C2C);filter:blur(100px);opacity:0.18;border-radius:999px;"></div>
+        <div style="position:relative;border:1px solid rgba(212,175,55,0.22);background:linear-gradient(135deg,rgba(255,255,255,0.06) 0%,rgba(255,255,255,0.01) 100%);backdrop-filter:blur(14px);padding:32px;border-radius:20px;text-align:center;">
+          <div style="width:128px;height:128px;margin:0 auto 18px;border-radius:999px;border:2px solid #D4AF37;overflow:hidden;background:#222;">
+            <img src="assets/chelsea.jpg" alt="Chelsea, Principal Agent" style="width:100%;height:100%;object-fit:cover;object-position:center top;" />
+          </div>
+          <h3 style="font-size:26px;font-weight:700;margin-bottom:4px;">Chelsea</h3>
+          <p style="color:#D4AF37;font-size:12px;letter-spacing:2px;text-transform:uppercase;margin-bottom:24px;">Principal Agent</p>
+          <div style="display:flex;flex-direction:column;gap:12px;">
+            <a href="#contact" style="display:flex;align-items:center;justify-content:center;gap:8px;width:100%;background:#D4AF37;color:#000;font-weight:600;padding:13px;border-radius:6px;transition:background .25s;" style-hover="background:#fff;">
+              <i data-lucide="calendar" style="width:16px;height:16px;"></i> Book a Viewing
+            </a>
+            <a href="{{ waLink }}" target="_blank" rel="noreferrer" style="display:flex;align-items:center;justify-content:center;gap:8px;width:100%;background:rgba(37,211,102,0.16);border:1px solid rgba(37,211,102,0.5);color:#25D366;padding:13px;border-radius:6px;transition:background .25s;" style-hover="background:rgba(37,211,102,0.28);">
+              <i data-lucide="message-square" style="width:16px;height:16px;"></i> WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" style="padding:100px 0;background:#0a0a0a;">
+    <div style="max-width:1200px;margin:0 auto;padding:0 24px;">
+      <div data-reveal style="text-align:center;margin-bottom:64px;opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease;">
+        <h2 style="color:#D4AF37;letter-spacing:3px;text-transform:uppercase;font-size:13px;margin-bottom:10px;font-weight:600;">Our Expertise</h2>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:46px;font-weight:600;">Premium Services</h3>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;">
+        <sc-for list="{{ services }}" as="srv" hint-placeholder-count="3">
+          <div data-reveal style="position:relative;background:#111111;border:1px solid rgba(255,255,255,0.1);padding:40px;border-radius:3px;overflow:hidden;opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease,border-color .5s ease;" style-hover="border-color:#D4AF37;">
+            <i data-lucide="{{ srv.icon }}" style="width:40px;height:40px;color:#D4AF37;margin-bottom:24px;"></i>
+            <h4 style="font-size:24px;font-weight:700;margin-bottom:14px;">{{ srv.title }}</h4>
+            <p style="color:#a8a8a8;line-height:1.65;font-weight:300;margin-bottom:30px;">{{ srv.desc }}</p>
+            <a href="#contact" style="display:inline-flex;align-items:center;gap:8px;color:#D4AF37;font-weight:600;transition:gap .25s;" style-hover="gap:14px;">
+              {{ srv.action }} <i data-lucide="arrow-right" style="width:16px;height:16px;"></i>
+            </a>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROPERTIES -->
+  <section id="properties" style="padding:100px 0;background:#0a0a0a;border-top:1px solid rgba(255,255,255,0.05);">
+    <div style="max-width:1200px;margin:0 auto;padding:0 24px;">
+      <div data-reveal style="margin-bottom:64px;opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease;">
+        <h2 style="color:#D4AF37;letter-spacing:3px;text-transform:uppercase;font-size:13px;margin-bottom:10px;font-weight:600;">Featured Listings</h2>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:46px;font-weight:600;">Exclusive Properties</h3>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px;">
+        <sc-for list="{{ properties }}" as="prop" hint-placeholder-count="3">
+          <div data-reveal style="background:#111111;border:1px solid rgba(255,255,255,0.1);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease,box-shadow .4s ease;" style-hover="box-shadow:0 24px 50px rgba(0,0,0,0.5);">
+            <div style="position:relative;height:240px;overflow:hidden;background:linear-gradient(135deg,#1c1c1c,#262626);">
+              <img src="{{ prop.img }}" alt="{{ prop.title }}" style="width:100%;height:100%;object-fit:cover;transition:transform .7s ease;" style-hover="transform:scale(1.08);" />
+              <div style="position:absolute;top:16px;right:16px;background:rgba(17,17,17,0.8);backdrop-filter:blur(8px);padding:5px 14px;border-radius:4px;color:#D4AF37;font-weight:600;font-size:13px;">Featured</div>
+            </div>
+            <div style="padding:30px;flex:1;display:flex;flex-direction:column;">
+              <div style="display:flex;align-items:center;gap:8px;color:#a8a8a8;font-size:14px;margin-bottom:12px;">
+                <i data-lucide="map-pin" style="width:16px;height:16px;color:#D4AF37;"></i> {{ prop.location }}
+              </div>
+              <h4 style="font-size:21px;font-weight:700;margin-bottom:8px;">{{ prop.title }}</h4>
+              <div style="font-size:26px;font-weight:300;color:#D4AF37;margin-bottom:24px;">{{ prop.price }}</div>
+              <div style="display:flex;justify-content:space-between;border-top:1px solid rgba(255,255,255,0.1);border-bottom:1px solid rgba(255,255,255,0.1);padding:16px 0;margin-bottom:24px;font-size:14px;color:#cfcfcf;">
+                <span>{{ prop.beds }} Bedrooms</span>
+                <span>{{ prop.baths }} Bathrooms</span>
+              </div>
+              <a href="#contact" style="margin-top:auto;width:100%;background:rgba(255,255,255,0.05);border:1px solid rgba(212,175,55,0.5);color:#D4AF37;text-align:center;padding:13px;border-radius:6px;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:600;transition:all .25s;" style-hover="background:#D4AF37;color:#000;">
+                <i data-lucide="calendar" style="width:16px;height:16px;"></i> Book a Viewing
+              </a>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT + MAP -->
+  <section id="contact" style="padding:100px 0;background:#0a0a0a;border-top:1px solid rgba(255,255,255,0.05);position:relative;">
+    <div style="max-width:1200px;margin:0 auto;padding:0 24px;">
+      <div data-reveal style="text-align:center;margin-bottom:64px;opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease;">
+        <h2 style="color:#D4AF37;letter-spacing:3px;text-transform:uppercase;font-size:13px;margin-bottom:10px;font-weight:600;">Connect</h2>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:46px;font-weight:600;">Speak to Chelsea Today</h3>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:48px;">
+        <!-- info + map -->
+        <div data-reveal style="display:flex;flex-direction:column;opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease;">
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px;margin-bottom:24px;">
+            <div style="background:rgba(255,255,255,0.05);padding:26px;border-radius:16px;border:1px solid rgba(255,255,255,0.1);">
+              <i data-lucide="map-pin" style="width:28px;height:28px;color:#D4AF37;margin-bottom:16px;"></i>
+              <h4 style="font-size:18px;font-weight:700;margin-bottom:8px;">Office Location</h4>
+              <p style="color:#a8a8a8;margin-bottom:16px;line-height:1.5;">10023 Andromeda Street<br>Otjiwarongo, Namibia</p>
+              <a href="https://maps.google.com/maps?daddr=10023+Andromeda+Street,+Otjiwarongo" target="_blank" rel="noreferrer" style="color:#D4AF37;font-size:14px;font-weight:600;display:flex;align-items:center;gap:6px;transition:color .2s;" style-hover="color:#fff;">
+                <i data-lucide="navigation" style="width:14px;height:14px;"></i> Get Directions
+              </a>
+            </div>
+            <div style="background:rgba(255,255,255,0.05);padding:26px;border-radius:16px;border:1px solid rgba(255,255,255,0.1);">
+              <i data-lucide="clock" style="width:28px;height:28px;color:#D4AF37;margin-bottom:16px;"></i>
+              <h4 style="font-size:18px;font-weight:700;margin-bottom:12px;">Office Hours</h4>
+              <ul style="color:#a8a8a8;font-size:14px;list-style:none;display:flex;flex-direction:column;gap:6px;">
+                <li style="display:flex;justify-content:space-between;"><span>Mon – Fri:</span><span>08:00 – 19:30</span></li>
+                <li style="display:flex;justify-content:space-between;"><span>Saturday:</span><span>09:00 – 14:00</span></li>
+                <li style="display:flex;justify-content:space-between;"><span>Sunday:</span><span>Closed</span></li>
+              </ul>
+            </div>
+          </div>
+          <div style="width:100%;flex:1;min-height:280px;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,0.1);">
+            <iframe src="https://maps.google.com/maps?q=10023%20Andromeda%20Street,%20Otjiwarongo,%20Namibia&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" style="border:0;min-height:280px;filter:invert(90%) hue-rotate(180deg) contrast(85%);" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Sharambea Properties Location"></iframe>
+          </div>
+        </div>
+
+        <!-- lead form -->
+        <div data-reveal style="opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease;">
+          <div style="background:#111111;border:1px solid rgba(255,255,255,0.1);padding:38px;border-radius:16px;height:100%;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden;">
+            <div style="position:absolute;top:0;right:0;width:240px;height:240px;background:rgba(212,175,55,0.05);filter:blur(80px);border-radius:999px;"></div>
+            <h4 style="font-size:24px;font-weight:700;margin-bottom:8px;position:relative;z-index:1;">Get a Free Property Consultation</h4>
+            <p style="color:#a8a8a8;margin-bottom:30px;position:relative;z-index:1;">Submit your details and Chelsea will contact you shortly.</p>
+            <form onSubmit="{{ handleSubmit }}" style="display:flex;flex-direction:column;gap:18px;position:relative;z-index:1;">
+              <input type="text" name="name" placeholder="Full Name" required style="width:100%;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:8px;padding:13px 16px;color:#fff;outline:none;transition:border-color .2s;" style-focus="border-color:#D4AF37;" />
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+                <input type="tel" name="phone" placeholder="Phone Number" required style="width:100%;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:8px;padding:13px 16px;color:#fff;outline:none;transition:border-color .2s;" style-focus="border-color:#D4AF37;" />
+                <input type="email" name="email" placeholder="Email Address" required style="width:100%;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:8px;padding:13px 16px;color:#fff;outline:none;transition:border-color .2s;" style-focus="border-color:#D4AF37;" />
+              </div>
+              <select name="service" required style="width:100%;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:8px;padding:13px 16px;color:#fff;outline:none;appearance:none;transition:border-color .2s;" style-focus="border-color:#D4AF37;">
+                <option value="" disabled selected>How can we help you?</option>
+                <option value="Booking a Viewing">Book a Viewing</option>
+                <option value="Buying Property">Buy Property</option>
+                <option value="Selling Property">Sell Property</option>
+                <option value="Renting Property">Rent Property</option>
+                <option value="Property Valuation">Property Valuation</option>
+              </select>
+              <textarea name="message" rows="4" placeholder="Your Message" required style="width:100%;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:8px;padding:13px 16px;color:#fff;outline:none;resize:vertical;transition:border-color .2s;" style-focus="border-color:#D4AF37;"></textarea>
+              <button type="submit" style="width:100%;background:#D4AF37;color:#000;font-weight:700;padding:16px;border:none;border-radius:8px;cursor:pointer;display:flex;justify-content:center;align-items:center;gap:10px;transition:background .25s;" style-hover="background:#fff;">
+                <i data-lucide="message-square" style="width:20px;height:20px;"></i> Send via WhatsApp
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer style="border-top:1px solid rgba(255,255,255,0.1);background:#000;padding:64px 0 32px;">
+    <div style="max-width:1200px;margin:0 auto;padding:0 24px;">
+      <div style="background:rgba(212,175,55,0.1);border:1px solid rgba(212,175,55,0.2);border-radius:16px;padding:44px;margin-bottom:64px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;">
+        <div>
+          <h3 style="font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:600;margin-bottom:8px;">Ready to make your move?</h3>
+          <p style="color:#a8a8a8;">Let's find the perfect property or buyer for you in Namibia.</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:16px;">
+          <a href="#contact" style="background:#D4AF37;color:#000;padding:14px 28px;border-radius:4px;font-weight:700;display:flex;align-items:center;gap:8px;transition:background .25s;" style-hover="background:#fff;">
+            <i data-lucide="calendar" style="width:18px;height:18px;"></i> Book a Viewing
+          </a>
+          <a href="{{ telLink }}" style="border:1px solid #D4AF37;color:#D4AF37;padding:14px 28px;border-radius:4px;font-weight:700;display:flex;align-items:center;gap:8px;transition:all .25s;" style-hover="background:#D4AF37;color:#000;">
+            <i data-lucide="phone" style="width:18px;height:18px;"></i> Speak to Chelsea Today
+          </a>
+        </div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:48px;margin-bottom:48px;">
+        <div style="grid-column:span 2;min-width:240px;">
+          <div style="font-size:22px;font-weight:800;letter-spacing:1px;display:flex;align-items:center;gap:10px;margin-bottom:24px;">
+            <i data-lucide="home" style="width:24px;height:24px;color:#D4AF37;"></i>
+            <span>SHARAMBEA<span style="color:#D4AF37;font-weight:300;">PROPERTIES CC</span></span>
+          </div>
+          <p style="color:#a8a8a8;max-width:380px;line-height:1.6;">Namibia's premier real estate agency, dedicated to connecting you with luxury living and outstanding investment opportunities.</p>
+        </div>
+        <div>
+          <h4 style="font-weight:700;margin-bottom:24px;text-transform:uppercase;letter-spacing:1.5px;font-size:13px;">Quick Links</h4>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:12px;color:#a8a8a8;">
+            <li><a href="#services" style="transition:color .2s;" style-hover="color:#D4AF37;">Our Services</a></li>
+            <li><a href="#properties" style="transition:color .2s;" style-hover="color:#D4AF37;">Properties</a></li>
+            <li><a href="#contact" style="transition:color .2s;" style-hover="color:#D4AF37;">Get a Free Property Consultation</a></li>
+            <li><a href="#contact" style="transition:color .2s;" style-hover="color:#D4AF37;">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 style="font-weight:700;margin-bottom:24px;text-transform:uppercase;letter-spacing:1.5px;font-size:13px;">Contact</h4>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:12px;color:#a8a8a8;">
+            <li style="display:flex;align-items:center;gap:8px;"><i data-lucide="phone" style="width:14px;height:14px;color:#D4AF37;"></i> +264 85 383 3201</li>
+            <li style="display:flex;align-items:center;gap:8px;"><i data-lucide="mail" style="width:14px;height:14px;color:#D4AF37;"></i> sharambeaproperties@gmail.com</li>
+            <li style="display:flex;align-items:flex-start;gap:8px;"><i data-lucide="map-pin" style="width:14px;height:14px;color:#D4AF37;margin-top:4px;flex-shrink:0;"></i> 10023 Andromeda Street, Otjiwarongo, Namibia</li>
+          </ul>
+        </div>
+      </div>
+      <div style="border-top:1px solid rgba(255,255,255,0.1);padding-top:32px;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;font-size:14px;color:#777;">
+        <p>© {{ year }} Sharambea Properties CC. All rights reserved.</p>
+        <p>Designed for Luxury &amp; Conversion.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING ASSISTANT -->
+  <sc-if value="{{ showChat }}" hint-placeholder-val="{{ true }}">
+    <div style="position:fixed;bottom:24px;right:24px;z-index:60;display:flex;flex-direction:column;align-items:flex-end;">
+      <sc-if value="{{ chatOpen }}" hint-placeholder-val="{{ false }}">
+        <div style="background:#111111;border:1px solid rgba(212,175,55,0.3);width:320px;border-radius:18px;box-shadow:0 10px 40px rgba(0,0,0,0.8);margin-bottom:16px;overflow:hidden;animation:popIn .25s ease;">
+          <div style="background:linear-gradient(90deg,#D4AF37,#AA8C2C);padding:14px 18px;display:flex;justify-content:space-between;align-items:center;color:#000;">
+            <div style="font-weight:700;display:flex;align-items:center;gap:8px;"><i data-lucide="message-square" style="width:18px;height:18px;"></i> Property Assistant</div>
+            <button onClick="{{ closeChat }}" style="background:none;border:none;cursor:pointer;color:#000;display:flex;"><i data-lucide="x" style="width:20px;height:20px;"></i></button>
+          </div>
+          <div style="padding:20px;height:260px;display:flex;flex-direction:column;gap:14px;overflow-y:auto;background:linear-gradient(135deg,rgba(255,255,255,0.04),rgba(255,255,255,0.01));">
+            <div style="background:rgba(255,255,255,0.1);width:85%;padding:12px;border-radius:10px;border-top-left-radius:0;font-size:14px;border:1px solid rgba(255,255,255,0.05);line-height:1.5;">
+              Welcome to Sharambea Properties. Are you looking to buy, sell, rent, or value a property?
+            </div>
+            <sc-if value="{{ chatStep0 }}" hint-placeholder-val="{{ true }}">
+              <div style="display:flex;flex-direction:column;gap:8px;margin-top:4px;">
+                <sc-for list="{{ chatOptions }}" as="opt" hint-placeholder-count="4">
+                  <button onClick="{{ pickService }}" style="text-align:left;font-size:14px;background:rgba(212,175,55,0.1);color:#D4AF37;border:1px solid rgba(212,175,55,0.3);padding:9px 12px;border-radius:6px;cursor:pointer;transition:background .2s;" style-hover="background:rgba(212,175,55,0.22);">{{ opt }}</button>
+                </sc-for>
+              </div>
+            </sc-if>
+            <sc-if value="{{ chatStep1 }}" hint-placeholder-val="{{ false }}">
+              <div style="background:rgba(255,255,255,0.1);width:85%;padding:12px;border-radius:10px;border-top-left-radius:0;font-size:14px;border:1px solid rgba(255,255,255,0.05);line-height:1.5;animation:popIn .25s ease;">
+                Excellent. Chelsea, our Principal Agent, is ready to assist you personally. How would you like to connect?
+                <div style="display:flex;flex-direction:column;gap:8px;margin-top:14px;">
+                  <a href="{{ telLink }}" style="background:#fff;color:#000;text-align:center;padding:9px;border-radius:5px;font-weight:600;font-size:12px;display:flex;justify-content:center;align-items:center;gap:8px;"><i data-lucide="phone" style="width:14px;height:14px;"></i> Call Chelsea</a>
+                  <a href="{{ waLink }}" target="_blank" rel="noreferrer" style="background:#25D366;color:#fff;text-align:center;padding:9px;border-radius:5px;font-weight:600;font-size:12px;display:flex;justify-content:center;align-items:center;gap:8px;"><i data-lucide="message-square" style="width:14px;height:14px;"></i> WhatsApp</a>
+                </div>
+              </div>
+            </sc-if>
+          </div>
+        </div>
+      </sc-if>
+      <button onClick="{{ toggleChat }}" style="width:56px;height:56px;border-radius:999px;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,0.5);background:#D4AF37;color:#000;transition:transform .2s;" style-hover="transform:scale(1.1);">
+        <sc-if value="{{ chatOpen }}" hint-placeholder-val="{{ false }}"><i data-lucide="x" style="width:24px;height:24px;"></i></sc-if>
+        <sc-if value="{{ chatClosed }}" hint-placeholder-val="{{ true }}"><i data-lucide="message-square" style="width:24px;height:24px;"></i></sc-if>
+      </button>
+    </div>
+  </sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1280,&quot;height&quot;:900},&quot;showChat&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;},&quot;whatsappNumber&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;264853833201&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;revealOnScroll&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;}}">
+class Component extends DCLogic {
+  state = { chatOpen: false, chatStep: 0 };
+
+  componentDidMount() {
+    this.onScroll = () => {
+      const nav = document.getElementById('site-nav');
+      if (!nav) return;
+      if (window.scrollY > 50) {
+        nav.style.background = 'rgba(17,17,17,0.92)';
+        nav.style.backdropFilter = 'blur(12px)';
+        nav.style.webkitBackdropFilter = 'blur(12px)';
+        nav.style.padding = '16px 0';
+        nav.style.borderBottom = '1px solid rgba(212,175,55,0.2)';
+        nav.style.boxShadow = '0 4px 30px rgba(0,0,0,0.5)';
+      } else {
+        nav.style.background = 'transparent';
+        nav.style.backdropFilter = 'none';
+        nav.style.webkitBackdropFilter = 'none';
+        nav.style.padding = '24px 0';
+        nav.style.borderBottom = '1px solid transparent';
+        nav.style.boxShadow = 'none';
+      }
+      this.checkReveals();
+    };
+    window.addEventListener('scroll', this.onScroll, { passive: true });
+    this.shown = new Set();
+    this.checkReveals();
+    let ticks = 0;
+    this._revealTimer = setInterval(() => {
+      this.checkReveals();
+      if (++ticks > 16) { clearInterval(this._revealTimer); this._revealTimer = null; }
+    }, 200);
+    window.addEventListener('load', () => this.checkReveals());
+    this.renderIcons();
+  }
+
+  componentWillUnmount() {
+    window.removeEventListener('scroll', this.onScroll);
+    if (this._revealTimer) clearInterval(this._revealTimer);
+  }
+
+  componentDidUpdate() { this.renderIcons(); this.checkReveals(); }
+
+  renderIcons() {
+    if (window.lucide && window.lucide.createIcons) {
+      try { window.lucide.createIcons(); } catch (e) {}
+    } else {
+      this._iconRetry = (this._iconRetry || 0) + 1;
+      if (this._iconRetry < 40) setTimeout(() => this.renderIcons(), 150);
+    }
+  }
+
+  checkReveals() {
+    if (!this.shown) this.shown = new Set();
+    const reveal = (this.props.revealOnScroll ?? true);
+    const els = document.querySelectorAll('[data-reveal]');
+    const trigger = window.innerHeight * 0.9;
+    els.forEach(el => {
+      const show = !reveal || this.shown.has(el) || el.getBoundingClientRect().top < trigger;
+      if (show) {
+        this.shown.add(el);
+        el.style.opacity = '1';
+        el.style.transform = 'none';
+      }
+    });
+  }
+
+  renderVals() {
+    const num = (this.props.whatsappNumber || '264853833201').replace(/[^0-9]/g, '');
+    return {
+      services: [
+        { id: 1, title: 'Selling Property', desc: 'Get expert assistance selling your property quickly and at the right market value.', icon: 'home', action: 'Request a Valuation' },
+        { id: 2, title: 'Buying Property', desc: 'Find your ideal home, investment, or commercial property.', icon: 'building-2', action: 'View Available Properties' },
+        { id: 3, title: 'Rentals', desc: 'Connecting landlords and tenants through a smooth rental process.', icon: 'key-round', action: 'Find Rentals' },
+      ],
+      properties: [
+        { id: 1, title: 'Luxury Villa in Klein Windhoek', location: 'Windhoek, Namibia', price: 'N$ 8,500,000', beds: 5, baths: 4, img: 'https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=800&q=80' },
+        { id: 2, title: 'Modern Coastal Estate', location: 'Swakopmund, Namibia', price: 'N$ 12,200,000', beds: 4, baths: 5, img: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80' },
+        { id: 3, title: 'Premium Apartment', location: 'Otjiwarongo, Namibia', price: 'N$ 1,800,000', beds: 2, baths: 2, img: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80' },
+      ],
+      chatOptions: ['I want to buy', 'I want to sell', 'I want to rent', 'I want a valuation'],
+      year: new Date().getFullYear(),
+      showChat: (this.props.showChat ?? true),
+      chatOpen: this.state.chatOpen,
+      chatClosed: !this.state.chatOpen,
+      chatStep0: this.state.chatStep === 0,
+      chatStep1: this.state.chatStep === 1,
+      waLink: 'https://wa.me/' + num,
+      telLink: 'tel:+' + num,
+      toggleChat: () => this.setState(s => ({ chatOpen: !s.chatOpen, chatStep: 0 })),
+      closeChat: () => this.setState({ chatOpen: false }),
+      pickService: () => this.setState({ chatStep: 1 }),
+      handleSubmit: (e) => {
+        e.preventDefault();
+        const f = e.currentTarget;
+        const v = (n) => (f.elements[n] && f.elements[n].value) || '';
+        const text = `Hello Chelsea, I am interested in ${v('service')}.%0A%0A*Name:* ${v('name')}%0A*Phone:* ${v('phone')}%0A*Email:* ${v('email')}%0A*Message:* ${v('message')}`;
+        window.open('https://wa.me/' + num + '?text=' + encodeURIComponent(text).replace(/%250A/g, '%0A'), '_blank');
+      },
+    };
+  }
+}
+</script>
+</body>
+</html>
