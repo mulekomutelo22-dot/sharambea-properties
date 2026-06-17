@@ -23,7 +23,43 @@
     select option{background:#111111;color:#fff;}
     a{text-decoration:none;color:inherit;}
     @keyframes popIn{from{opacity:0;transform:translateY(16px) scale(.96);}to{opacity:1;transform:none;}}
-  </style>
+
+    /* MOBILE FIXES */
+    @media(max-width:768px){
+      /* Hide nav links on mobile */
+      #nav-links{display:none !important;}
+      /* Smaller nav padding */
+      #site-nav > div{padding:0 16px !important;}
+      /* Brand font size */
+      #nav-brand{font-size:16px !important;}
+      /* Hero padding */
+      section:first-of-type{padding:100px 0 48px !important;}
+      /* Stack hero content */
+      #hero-inner{flex-direction:column !important;gap:32px !important;}
+      /* Agent card full width */
+      #agent-card{flex:1 1 100% !important;max-width:320px !important;margin:0 auto !important;}
+      /* Smaller headings */
+      h1{font-size:clamp(36px,9vw,56px) !important;}
+      h3{font-size:clamp(28px,7vw,40px) !important;}
+      /* CTA buttons stack */
+      #hero-btns{flex-direction:column !important;}
+      #hero-btns a{width:100% !important;justify-content:center !important;}
+      /* Section padding */
+      section{padding:64px 0 !important;}
+      section > div{padding:0 16px !important;}
+      /* Contact grid single column */
+      #contact-grid{grid-template-columns:1fr !important;}
+      /* Form grid single column */
+      .form-row{grid-template-columns:1fr !important;}
+      /* Footer stack */
+      #footer-grid{grid-template-columns:1fr !important;gap:24px !important;}
+      /* Nav CTA smaller */
+      #nav-cta{padding:8px 14px !important;font-size:11px !important;}
+    }
+    @media(max-width:480px){
+      h1{font-size:clamp(32px,10vw,48px) !important;}
+      #site-nav{padding:14px 0 !important;}
+    }  </style>
 </helmet>
 
 <div data-screen-label="Landing" style="background:#111111;min-height:100vh;position:relative;">
@@ -35,12 +71,12 @@
         <i data-lucide="home" style="width:26px;height:26px;color:#D4AF37;"></i>
         <span>SHARAMBEA<span style="color:#D4AF37;font-weight:300;margin-left:2px;">PROPERTIES</span></span>
       </div>
-      <div style="display:flex;gap:34px;font-size:12px;text-transform:uppercase;letter-spacing:2px;color:#cfcfcf;align-items:center;">
+      <div id="nav-links" style="display:flex;gap:34px;font-size:12px;text-transform:uppercase;letter-spacing:2px;color:#cfcfcf;align-items:center;">
         <a href="#services" style="transition:color .2s;" style-hover="color:#D4AF37;">Services</a>
         <a href="#properties" style="transition:color .2s;" style-hover="color:#D4AF37;">Properties</a>
         <a href="#contact" style="transition:color .2s;" style-hover="color:#D4AF37;">Contact</a>
       </div>
-      <a href="#contact" style="display:flex;align-items:center;gap:8px;border:1px solid #D4AF37;background:rgba(212,175,55,0.1);color:#D4AF37;padding:10px 22px;border-radius:999px;font-size:13px;font-weight:600;transition:all .25s;" style-hover="background:#D4AF37;color:#000;">
+      <a id="nav-cta" href="#contact" style="display:flex;align-items:center;gap:8px;border:1px solid #D4AF37;background:rgba(212,175,55,0.1);color:#D4AF37;padding:10px 22px;border-radius:999px;font-size:13px;font-weight:600;transition:all .25s;" style-hover="background:#D4AF37;color:#000;">
         <i data-lucide="calendar" style="width:16px;height:16px;"></i> Book a Viewing
       </a>
     </div>
@@ -50,9 +86,9 @@
   <section style="position:relative;min-height:100vh;display:flex;align-items:center;padding:120px 0 60px;overflow:hidden;">
     <div style="position:absolute;inset:0;z-index:0;">
       <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(17,17,17,0.92) 0%,rgba(17,17,17,0.75) 55%,rgba(17,17,17,0.55) 100%);z-index:10;"></div>
-      <img src="https://images.unsplash.com/photo-1600607687931-570a27ac5555?auto=format&fit=crop&w=2000&q=80" alt="Luxury Real Estate" style="width:100%;height:100%;object-fit:cover;" />
+      <img src="https://images.unsplash.com/photo-1600607687931-570a27ac5555?auto=format&fit=crop&w=2000&q=80" alt="" style="width:100%;height:100%;object-fit:cover;" />
     </div>
-    <div style="max-width:1200px;margin:0 auto;padding:0 24px;position:relative;z-index:10;display:flex;flex-wrap:wrap;align-items:center;gap:48px;width:100%;">
+    <div id="hero-inner" style="max-width:1200px;margin:0 auto;padding:0 24px;position:relative;z-index:10;display:flex;flex-wrap:wrap;align-items:center;gap:48px;width:100%;">
       <div data-reveal style="flex:1 1 520px;opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease;">
         <div style="display:flex;align-items:center;gap:10px;margin-bottom:26px;">
           <div style="display:flex;gap:2px;color:#D4AF37;">
@@ -72,7 +108,7 @@
         <p style="font-size:19px;line-height:1.6;color:#a8a8a8;margin-bottom:38px;max-width:540px;font-weight:300;">
           Helping clients buy, sell and rent properties with confidence. Benefit from expert local knowledge and personalized service.
         </p>
-        <div style="display:flex;flex-wrap:wrap;gap:16px;margin-bottom:44px;">
+        <div id="hero-btns" style="display:flex;flex-wrap:wrap;gap:16px;margin-bottom:44px;">
           <a href="#contact" style="background:#D4AF37;color:#000;padding:16px 30px;border-radius:3px;font-weight:600;letter-spacing:.3px;display:flex;align-items:center;justify-content:center;gap:10px;transition:background .25s;" style-hover="background:#fff;">
             Get a Free Property Consultation <i data-lucide="arrow-right" style="width:18px;height:18px;"></i>
           </a>
